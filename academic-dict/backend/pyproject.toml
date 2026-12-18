@@ -1,0 +1,18 @@
+[project]
+name = "academic-dict-backend"
+version = "0.1.0"
+description = "API for the academic vocabulary dictionary"
+requires-python = ">=3.12"
+dependencies = [
+    "django>=5.2,<5.3",               # 5.2 is an LTS release
+    "djangorestframework>=3.16,<3.19",
+    "django-cors-headers>=4.7,<5",
+    "psycopg[binary]>=3.2,<4",
+    "redis>=5,<9",
+]
+
+[dependency-groups]
+dev = []
+
+[tool.uv]
+package = false
